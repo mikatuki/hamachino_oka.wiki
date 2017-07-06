@@ -5,5 +5,4 @@
 `sudo apt-get upgrade`
 
 アイウエオ
-
 カキクケコ
