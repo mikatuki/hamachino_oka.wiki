@@ -1,8 +1,7 @@
 使ったAPI記入
 
 
-## 【gooラボ固有表現抽出API】
-URL : [goolab](https://labs.goo.ne.jp/api/jp/named-entity-extraction/)
+## 【[gooラボ固有表現抽出API](https://labs.goo.ne.jp/api/jp/named-entity-extraction/)】
 <br>文章データを与えると、その中の固有表現を返してくれる
 <br>
 <br>
