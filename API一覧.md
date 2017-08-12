@@ -19,6 +19,7 @@
 <br />
 
 ## [【GoogleカスタムサーチAPI/(Custom Search JSON/Atom API)】](https://developers.google.com/custom-search/)
+<br>[利用制限:100/日]
 <br>地名情報から画像を取得する際に使用予定
 <br>1日に100リクエストしか送れない！→当日心配！
 <br>作中に10箇所の地名が出てきたとして、10作品で上限に達します。恐ろしい
