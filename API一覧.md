@@ -2,7 +2,7 @@
 
 
 ## 【gooラボ固有表現抽出API】
-URL : [https://labs.goo.ne.jp/api/jp/named-entity-extraction/](gooAPI)
+URL : [goolab](https://labs.goo.ne.jp/api/jp/named-entity-extraction/)
 <br>文章データを与えると、その中の固有表現を返してくれる
 <br>
 <br>
