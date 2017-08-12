@@ -1,15 +1,14 @@
 使ったAPI記入
 
 
-## 【[gooラボ固有表現抽出API](https://labs.goo.ne.jp/api/jp/named-entity-extraction/)】
+## [【gooラボ固有表現抽出API】](https://labs.goo.ne.jp/api/jp/named-entity-extraction/)
 <br>文章データを与えると、その中の固有表現を返してくれる
 <br>
 <br>
 <br />
 <br />
 <br />
-## 【Yahoo!ジオコーダAPI】
-URL : [https://developer.yahoo.co.jp/webapi/map/openlocalplatform/v1/geocoder.html](Yahoo!ジオコーダAPI)
+## [【Yahoo!ジオコーダAPI】](https://developer.yahoo.co.jp/webapi/map/openlocalplatform/v1/geocoder.html)
 <br>文字列を渡すと、その文字列を含む(近い?)地名の詳細情報を返してくれる
 <br>
 <br>
@@ -18,8 +17,7 @@ URL : [https://developer.yahoo.co.jp/webapi/map/openlocalplatform/v1/geocoder.ht
 <br />
 <br />
 
-## 【GoogleカスタムサーチAPI/(Custom Search JSON/Atom API)】
-URL : [https://developers.google.com/custom-search/]()
+## [【GoogleカスタムサーチAPI/(Custom Search JSON/Atom API)】](https://developers.google.com/custom-search/)
 <br>地名情報から画像を取得する際に使用予定
 <br>1日に100リクエストしか送れない！→当日心配！
 <br>作中に10箇所の地名が出てきたとして、10作品で上限に達します。恐ろしい
