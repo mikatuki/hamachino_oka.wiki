@@ -8,6 +8,31 @@
 <br />
 <br />
 <br />
+## [【プレイスオートコンプリート/GooglePlaceAPI】](https://developers.google.com/places/web-service/autocomplete?hl=ja)
+<br>[利用制限： 1,000request/24時間 (GooglePlaceAPI 全体)]
+<br>
+<br>
+<br />
+<br />
+<br />
+## [【プレイス詳細/GooglePlaceAPI】](https://developers.google.com/places/web-service/details?hl=ja)
+<br>[利用制限： 1,000request/24時間 (GooglePlaceAPI 全体)]
+<br>
+<br>
+<br />
+<br />
+<br />
+## [【プレイスフォト/GooglePlaceAPI】](https://developers.google.com/places/web-service/photos?hl=ja)
+<br>[利用制限： 1,000request/24時間 (GooglePlaceAPI 全体)]
+<br>
+<br>
+<br />
+<br />
+<br />
+#以下、使わなくなったAPI達
+<br />
+<br />
+<br />
 ## [【Yahoo!ジオコーダAPI】](https://developer.yahoo.co.jp/webapi/map/openlocalplatform/v1/geocoder.html)
 <br>[利用制限：50000/日 (Yahoo!API全体) ]
 <br>文字列を渡すと、その文字列を含む(近い?)地名の詳細情報を返してくれる
