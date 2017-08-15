@@ -6,29 +6,31 @@
 <br>
 <br>
 <br />
-<br />
-<br />
+
 ## [【プレイスオートコンプリート/GooglePlaceAPI】](https://developers.google.com/places/web-service/autocomplete?hl=ja)
 <br>[利用制限： 1,000request/24時間 (GooglePlaceAPI 全体)]
 <br>
 <br>
 <br />
-<br />
-<br />
+
 ## [【プレイス詳細/GooglePlaceAPI】](https://developers.google.com/places/web-service/details?hl=ja)
 <br>[利用制限： 1,000request/24時間 (GooglePlaceAPI 全体)]
 <br>
 <br>
 <br />
-<br />
-<br />
+
 ## [【プレイスフォト/GooglePlaceAPI】](https://developers.google.com/places/web-service/photos?hl=ja)
 <br>[利用制限： 1,000request/24時間 (GooglePlaceAPI 全体)]
 <br>
 <br>
 <br />
+
+## [【MapsJavaScriptAPI/GoogleMapAPI】](https://developers.google.com/maps/documentation/javascript/?hl=ja)
+<br>[利用制限： マップロード25,000回/日]
+<br>mapスタイルの生成に便利なサイト ： [Create map style](https://mapstyle.withgoogle.com/)
+<br>
 <br />
-<br />
+
 # 以下、使わなくなったAPI達
 <br />
 <br />
